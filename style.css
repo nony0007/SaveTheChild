@@ -1,0 +1,10 @@
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#0b0d14;color:#e7ecf3;display:flex;flex-direction:column}
+#topbar{display:flex;gap:8px;align-items:center;padding:8px 12px;background:#0f172a;border-bottom:1px solid #1f2a44;flex-wrap:wrap}
+h1{font-size:16px;margin:0 8px 0 0}
+.badge{background:#0f172a;border:1px solid #223047;border-radius:9px;padding:3px 7px}
+button{border:none;padding:6px 10px;border-radius:10px;background:#1e293b;color:#e7ecf3;cursor:pointer}
+button:hover{filter:brightness(1.1)}
+#craft{margin-left:auto;display:flex;gap:10px;align-items:center}
+#wrap{flex:1;display:flex;align-items:center;justify-content:center;background:#07090f}
+#game{display:block;width:960px;height:600px;max-width:100%;border:0;image-rendering:pixelated;background:#07090f}

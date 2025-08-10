@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+  <meta http-equiv="Pragma" content="no-cache"/>
+  <meta http-equiv="Expires" content="0"/>
+  <title>Family Rescue: 99 Nights</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header id="topbar">
+    <h1>Family Rescue: 99 Nights</h1>
+    <button id="btnHelp">Help</button>
+    <button id="btnRestart">Restart</button>
+    <button id="btnPause">Pause</button>
+    <span class="badge" id="bDay">Day 1</span>
+    <span class="badge" id="bTime">Dawn</span>
+    <span class="badge" id="bNights">Nights left: 99</span>
+    <span class="badge" id="bRunes">Runes: 0/3</span>
+    <span class="badge" id="bGoal">Goal: Rescue the child & build a house</span>
+    <div id="craft">
+      <span>Craft:</span>
+      <button data-craft="shovel">Shovel (wood3 + stone2)</button>
+      <button data-craft="frame">House Frame (wood20 + stone10)</button>
+    </div>
+  </header>
+  <main id="wrap">
+    <canvas id="game" width="960" height="600"></canvas>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
